@@ -5,6 +5,15 @@ nav_order: 2
 
 > **The 3.7.x series is deprecated.** It will get no further releases; please upgrade to the 3.8.x series, which carries every 3.7.x fix plus the new graphical interface.
 
+# Version 3.8.7
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.7-setup.exe)
+
+## Updates
+
+- `nwsddp.exe` run outside the GUI (e.g. from a script) now uses the execution options saved by the GUI (`%APPDATA%\PSR\NwSddp3\nwsddp.OPT`, or the folder in `NWSDDP_USERDIR`) when the working directory has no `nwsddp.OPT`. The options file actually read is shown in the run log.
+
+
 # Version 3.8.6
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.6-setup.exe)

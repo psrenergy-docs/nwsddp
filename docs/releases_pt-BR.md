@@ -5,6 +5,15 @@ nav_order: 2
 
 > **A série 3.7.x está descontinuada.** Ela não terá novas versões; atualize para a série 3.8.x, que inclui todas as correções da 3.7.x e a nova interface gráfica.
 
+# Versão 3.8.7
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.7-setup.exe)
+
+## Atualizações
+
+- O `nwsddp.exe` executado fora da interface (por exemplo, por um script) passa a usar as opções de execução salvas pela interface (`%APPDATA%\PSR\NwSddp3\nwsddp.OPT`, ou a pasta em `NWSDDP_USERDIR`) quando o diretório de trabalho não tem `nwsddp.OPT`. O arquivo de opções efetivamente lido aparece no log da execução.
+
+
 # Versão 3.8.6
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.6-setup.exe)
