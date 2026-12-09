@@ -5,6 +5,15 @@ nav_order: 2
 
 > **A série 3.7.x está descontinuada.** Ela não terá novas versões; atualize para a série 3.8.x, que inclui todas as correções da 3.7.x e a nova interface gráfica.
 
+# Versão 3.8.8
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.8-setup.exe)
+
+## Atualizações
+
+- A opção de converter a curva de aversão ao risco (CAR) em restrições de conjunto de reservatórios (`RCAR`, SDDP 16.1) passa a vir habilitada por padrão. Opções de execução já salvas não são alteradas.
+
+
 # Versão 3.8.7
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.7-setup.exe)
