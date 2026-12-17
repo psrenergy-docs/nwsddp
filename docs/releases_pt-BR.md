@@ -5,6 +5,15 @@ nav_order: 2
 
 > **A série 3.7.x está descontinuada.** Ela não terá novas versões; atualize para a série 3.8.x, que inclui todas as correções da 3.7.x e a nova interface gráfica.
 
+# Versão 3.8.9
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.9-setup.exe)
+
+## Atualizações
+
+- Adiciona MDC para PMO 2026/12.
+
+
 # Versão 3.8.8
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.8-setup.exe)

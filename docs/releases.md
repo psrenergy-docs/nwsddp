@@ -5,6 +5,15 @@ nav_order: 2
 
 > **The 3.7.x series is deprecated.** It will get no further releases; please upgrade to the 3.8.x series, which carries every 3.7.x fix plus the new graphical interface.
 
+# Version 3.8.9
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.9-setup.exe)
+
+## Updates
+
+- Add PMO 2026/12 MDC.
+
+
 # Version 3.8.8
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.8-setup.exe)
