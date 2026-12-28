@@ -5,6 +5,17 @@ nav_order: 2
 
 > **A série 3.7.x está descontinuada.** Ela não terá novas versões; atualize para a série 3.8.x, que inclui todas as correções da 3.7.x e a nova interface gráfica.
 
+# Versão 3.8.11
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.11-setup.exe)
+
+## Correções
+
+- As restrições elétricas (`restricao-eletrica.csv`) que terminam em dezembro agora deixam de valer após o seu último mês. Antes, o último limite permanecia ativo até o fim do estudo.
+- Uma execução sem o arquivo `nwsddp.OPT` agora usa as mesmas opções padrão mostradas na interface gráfica. `CARP`, `CMNT`, `NSIM` e `NFIO` tinham padrões diferentes, e o mesmo deck podia gerar um caso diferente.
+- O log de execução agora mostra a descrição correta das opções de dois valores (ex.: `NSIM`) e informa quando nenhum arquivo de opções foi encontrado.
+
+
 # Versão 3.8.9
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.9-setup.exe)

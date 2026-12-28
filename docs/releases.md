@@ -5,6 +5,17 @@ nav_order: 2
 
 > **The 3.7.x series is deprecated.** It will get no further releases; please upgrade to the 3.8.x series, which carries every 3.7.x fix plus the new graphical interface.
 
+# Version 3.8.11
+
+🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.11-setup.exe)
+
+## Fixes
+
+- Electrical restrictions (`restricao-eletrica.csv`) that end in December are now lifted after their last month. Their last limit used to stay active until the end of the study.
+- A run with no `nwsddp.OPT` file now uses the same default options the graphical interface shows. `CARP`, `CMNT`, `NSIM` and `NFIO` had different defaults, so the same deck could give a different case.
+- The run log now shows the correct description of the options that take two values (e.g. `NSIM`), and says when no options file was found.
+
+
 # Version 3.8.9
 
 🔗 [Download](https://www.psr-inc.com/app/link/?t=d&f=nwsddp-3.8.9-setup.exe)
